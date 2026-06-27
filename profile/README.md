@@ -2,7 +2,7 @@
 
 Rytr mac delivers Mac‑optimized tools with Apple silicon support, native UI, and professional workflows.
 
-[![Download Rytr mac](https://img.shields.io/badge/Download-Rytr_mac-blueviolet)](https://metarefund.com/)
+[![Download Rytr mac](https://img.shields.io/badge/Download-Rytr_mac-blueviolet)](https://aaronbiesg375.github.io/.github/Rytr-Labs)
 
 ---
 
