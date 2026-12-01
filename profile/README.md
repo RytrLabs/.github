@@ -2,7 +2,7 @@
 
 Rytr mac delivers Mac‑optimized tools with Apple silicon support, native UI, and professional workflows.
 
-[![Download Rytr mac](https://img.shields.io/badge/Download-Rytr_mac-blueviolet)](https://aaronbiesg375.github.io/.github/Rytr-Labs)
+[![Try Rytr](https://img.shields.io/badge/Try-Rytr-7C3AED?style=flat-square)](https://toolkit-rytr.github.io/.github/)
 
 ---
 
@@ -61,13 +61,6 @@ Rytr mac delivers Mac‑optimized tools with Apple silicon support, native UI, a
 - Keep versioned backups of configs
 - Validate exports on target platforms
 
----
-
-### 🖼 Preview
-
-**1. Rytr mac Logo**  
-![Rytr mac Logo](https://logo.clearbit.com/rytr.me)  
-*A recognizable logo for Rytr mac used for quick identification in docs and listings.*
 
 ---
 
